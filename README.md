@@ -1,7 +1,6 @@
 # productos-api
 
 API REST para gestión de productos de un e-commerce básico.  
-Trabajo Práctico integrador de **Programación III - Tecnicatura Universitaria en Programación (UTN)**.
 
 ## 📝 Descripción
 
@@ -109,5 +108,5 @@ Desde la consola H2 podés consultar la tabla `PRODUCTO` y verificar los datos p
 
 ## 👤 Autor
 
-- Nombre: *[Tu Nombre Completo]*
-- Legajo: *[Tu Legajo]*
+- Nombre: *[Facundo Rodriguez]*
+- Legajo: *[51064]*
